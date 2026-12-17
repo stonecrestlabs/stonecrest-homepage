@@ -70,7 +70,7 @@
               <span class="chain-row"><span>hash</span><code>e9c7&hellip;41f0</code></span>
             </li>
           </ol>
-          <p class="panel-note">Each block stores the hash of the block before it. Change any earlier record and every later hash stops matching.</p>
+          <p class="panel-note">Each block stores the SHA3-256 hash of the block before it and carries a NIST ML-DSA-65 post-quantum signature. Change any earlier record and verification fails.</p>
         </aside>
       </div>
     </section>
@@ -107,22 +107,29 @@
               <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M8 13h4M8 16h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
             </div>
             <h3>Citizen &amp; Jurisdiction Portals</h3>
-            <p>Role-separated portals for citizens, jurisdictions, and system owners, plus an optional public results portal that each jurisdiction can enable or disable.</p>
+            <p>Role-separated portals for citizens, jurisdictions, and system owners, plus an optional public records portal that each jurisdiction can enable or disable.</p>
           </article>
           <article class="card">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="3" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 14h3v3h-3zM19 14h2M14 19h2M19 19h2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
             </div>
-            <h3>Cryptographic Receipt &amp; Ballot Verification</h3>
-            <p>Each recorded ballot receives a unique vote code that can be checked against the ledger. Printed ballots, receipts, and citizen ID cards carry QR codes that point to verification.</p>
+            <h3>Cryptographic Receipt &amp; Credential Verification</h3>
+            <p>Each recorded transaction and disbursement receives a unique verification code that can be checked against the ledger. Printed credentials, records, and disbursement receipts carry QR codes pointing directly to verification.</p>
           </article>
           <article class="card">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 7h.01M7 17h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
             </div>
-            <h3>Sovereign Self-Hosted Deployment</h3>
+            <h3>Self-Hosted Deployment</h3>
             <p>A lightweight Python application with file-based storage that can run on a cloud host or on infrastructure the operator controls, keeping ledger data, documents, and exports in one backed-up location.</p>
           </article>
+        </div>
+        <div class="prose" style="margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.12);">
+          <p class="eyebrow">Implemented: Post-Quantum Cryptography</p>
+          <p><strong>NIST FIPS 204 (ML-DSA-65) Digital Signatures:</strong> Stonecrest Ledger signs every new ledger block with ML-DSA-65, the NIST-standardized lattice-based post-quantum signature algorithm (security category 3). Each signature is checked during chain verification, so any alteration of a sealed record is detected.</p>
+          <p><strong>NIST FIPS 202 SHA3-256 Hash Chaining:</strong> New blocks are linked with SHA3-256 hashes, and each participant credential is identified by a SHA3-256 fingerprint of its ML-DSA-65 public key. Participant credentials are issued as ML-DSA-65 key pairs.</p>
+          <p class="eyebrow" style="margin-top: 1.5rem;">Active R&amp;D Tracks</p>
+          <p><strong>AI-Assisted Audit &amp; Anomaly Verification:</strong> Researching deterministic, human-auditable AI verification workflows to flag irregular disbursements, sequence gaps, and compliance exceptions across multi-jurisdiction ledgers.</p>
         </div>
       </div>
     </section>
@@ -132,17 +139,17 @@
         <div>
           <p class="eyebrow">Flagship Platform</p>
           <h2>Stonecrest Ledger</h2>
-          <p class="lede lede-sm">A civic ledger platform that brings jurisdiction administration, citizen participation, and independent verification together on one hash-linked record chain.</p>
+          <p class="lede lede-sm">A civic ledger platform that brings jurisdiction administration, citizen record access, and independent verification together on one hash-linked record chain.</p>
           <a class="btn btn-primary" href="https://ledger.stonecrestlabs.com">Launch Stonecrest Ledger <span aria-hidden="true">&rarr;</span></a>
           <p class="url-note">ledger.stonecrestlabs.com</p>
         </div>
         <ul class="feature-list">
-          <li><strong>Jurisdiction administration.</strong> Register citizens, manage records, review results, and export results as structured data.</li>
-          <li><strong>Citizen participation.</strong> Citizens sign in with their own credentials and cast a ballot, with one recorded vote per citizen.</li>
-          <li><strong>Hash-linked blocks.</strong> Votes and program payments are committed to blocks linked by SHA-256 hashes.</li>
-          <li><strong>Verifiable receipts.</strong> Vote codes let a recorded ballot be looked up and confirmed against the ledger.</li>
-          <li><strong>Printable documents.</strong> Ballots, citizen ID cards with QR codes, and payment receipts are generated as PDFs.</li>
-          <li><strong>Public results portal.</strong> Jurisdictions can publish results for public viewing when they choose.</li>
+          <li><strong>Jurisdiction administration.</strong> Register participants, manage agency records, audit activity, and export structured compliance data.</li>
+          <li><strong>Role-separated portals.</strong> Dedicated portals for citizens, jurisdictions, and system administrators with isolated access controls.</li>
+          <li><strong>Hash-linked blocks.</strong> Program disbursements, public records, and official attestations are committed to blocks linked by SHA3-256 hashes and signed with NIST FIPS 204 ML-DSA-65 post-quantum signatures.</li>
+          <li><strong>Verifiable receipts.</strong> Unique verification codes let any recorded transaction or attestation be looked up and confirmed against the ledger.</li>
+          <li><strong>Printable documents.</strong> Verifiable ID credentials with QR codes and official disbursement receipts are generated as PDFs.</li>
+          <li><strong>Public transparency portal.</strong> Jurisdictions can publish aggregate public records and audit summaries when they choose.</li>
         </ul>
       </div>
     </section>
