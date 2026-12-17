@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stonecrest Labs LLC | Verifiable Civic &amp; Public-Sector Ledger Infrastructure</title>
+  <meta name="description" content="Stonecrest Labs LLC is an Arizona research and engineering company building tamper-evident, auditable ledger infrastructure for civic and public-sector records.">
+  <meta name="theme-color" content="#0b1424">
+  <link rel="canonical" href="https://stonecrestlabs.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1424'/%3E%3Cpath d='M6 22h20M9 17h14M12 12h8M16 6l4 6h-8z' stroke='%23c9a35b' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Stonecrest Labs home">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="6" fill="#12203a"/>
+          <path d="M6 22h20M9 17h14M12 12h8M16 6l4 6h-8z" stroke="#c9a35b" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Stonecrest <span>Labs</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#ledger">Stonecrest Ledger</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://ledger.stonecrestlabs.com">Launch Ledger <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Research &amp; Engineering &middot; Arizona, United States</p>
+          <h1>Verifiable ledger infrastructure for civic and public-sector records.</h1>
+          <p class="lede">Stonecrest Labs LLC designs and builds tamper-evident ledgers, auditable public-sector record systems, and deterministic verification tools &mdash; so that citizens, agencies, and auditors can independently confirm what was recorded.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://ledger.stonecrestlabs.com">Open Stonecrest Ledger <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-ghost" href="#capabilities">Explore capabilities</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Ledger architecture overview">
+          <div class="panel-head">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="panel-title">Hash-linked ledger</span>
+          </div>
+          <ol class="chain">
+            <li>
+              <span class="chain-idx">Block 0</span>
+              <span class="chain-row"><span>prev</span><code>0</code></span>
+              <span class="chain-row"><span>hash</span><code>a3f1&hellip;9c2e</code></span>
+            </li>
+            <li>
+              <span class="chain-idx">Block 1</span>
+              <span class="chain-row"><span>prev</span><code>a3f1&hellip;9c2e</code></span>
+              <span class="chain-row"><span>hash</span><code>7b04&hellip;d81a</code></span>
+            </li>
+            <li>
+              <span class="chain-idx">Block 2</span>
+              <span class="chain-row"><span>prev</span><code>7b04&hellip;d81a</code></span>
+              <span class="chain-row"><span>hash</span><code>e9c7&hellip;41f0</code></span>
+            </li>
+          </ol>
+          <p class="panel-note">Each block stores the hash of the block before it. Change any earlier record and every later hash stops matching.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-light" id="mission">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow eyebrow-dark">Mission</p>
+          <h2>Public records that can be checked, not just trusted.</h2>
+        </div>
+        <div class="prose">
+          <p>Stonecrest Labs LLC is an Arizona limited liability company focused on research, engineering, and verifiable civic and government software infrastructure. Our work centers on a simple principle: a record system should let anyone with the right access confirm, on their own, that a record has not been altered.</p>
+          <p>We build the ledgers, portals, and verification tools that make that possible for jurisdictions and the citizens they serve, with an architecture that can be deployed on infrastructure the operator controls.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Capabilities &amp; R&amp;D Focus</p>
+          <h2>Core areas of work</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Tamper-Evident Audit Ledgers</h3>
+            <p>Records for each jurisdiction are sealed into blocks, and every block carries the cryptographic hash of the one before it. Any later alteration breaks the chain and is detectable during an audit.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M8 13h4M8 16h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Citizen &amp; Jurisdiction Portals</h3>
+            <p>Role-separated portals for citizens, jurisdictions, and system owners, plus an optional public results portal that each jurisdiction can enable or disable.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="3" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 14h3v3h-3zM19 14h2M14 19h2M19 19h2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Cryptographic Receipt &amp; Ballot Verification</h3>
+            <p>Each recorded ballot receives a unique vote code that can be checked against the ledger. Printed ballots, receipts, and citizen ID cards carry QR codes that point to verification.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 7h.01M7 17h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Sovereign Self-Hosted Deployment</h3>
+            <p>A lightweight Python application with file-based storage that can run on a cloud host or on infrastructure the operator controls, keeping ledger data, documents, and exports in one backed-up location.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ledger">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Flagship Platform</p>
+          <h2>Stonecrest Ledger</h2>
+          <p class="lede lede-sm">A civic ledger platform that brings jurisdiction administration, citizen participation, and independent verification together on one hash-linked record chain.</p>
+          <a class="btn btn-primary" href="https://ledger.stonecrestlabs.com">Launch Stonecrest Ledger <span aria-hidden="true">&rarr;</span></a>
+          <p class="url-note">ledger.stonecrestlabs.com</p>
+        </div>
+        <ul class="feature-list">
+          <li><strong>Jurisdiction administration.</strong> Register citizens, manage records, review results, and export results as structured data.</li>
+          <li><strong>Citizen participation.</strong> Citizens sign in with their own credentials and cast a ballot, with one recorded vote per citizen.</li>
+          <li><strong>Hash-linked blocks.</strong> Votes and program payments are committed to blocks linked by SHA-256 hashes.</li>
+          <li><strong>Verifiable receipts.</strong> Vote codes let a recorded ballot be looked up and confirmed against the ledger.</li>
+          <li><strong>Printable documents.</strong> Ballots, citizen ID cards with QR codes, and payment receipts are generated as PDFs.</li>
+          <li><strong>Public results portal.</strong> Jurisdictions can publish results for public viewing when they choose.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-light" id="leadership">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow eyebrow-dark">Leadership</p>
+          <h2>Principal</h2>
+        </div>
+        <div class="leader">
+          <div class="leader-avatar" aria-hidden="true">NP</div>
+          <div>
+            <h3>Nicholas Perez</h3>
+            <p class="leader-role">Principal, Stonecrest Labs LLC</p>
+            <p>Principal Nicholas Perez leads Stonecrest Labs LLC. His engineering background is in building full-stack dealer operations software, including a custom CRM backend and workflow modules, alongside applied cryptographic and verifiable systems architecture. He directs the company&rsquo;s work on tamper-evident civic ledger infrastructure and deterministic verification tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Discuss a pilot, research collaboration, or deployment.</h2>
+          <p class="lede lede-sm">For inquiries about Stonecrest Ledger, public-sector pilots, or research partnerships, reach us by email.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:contact@stonecrestlabs.com">contact@stonecrestlabs.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Stonecrest Labs LLC &middot; Arizona, United States &middot; <a href="https://stonecrestlabs.com">stonecrestlabs.com</a></p>
+      <nav aria-label="Footer">
+        <a href="#mission">Mission</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="https://ledger.stonecrestlabs.com">Stonecrest Ledger</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
